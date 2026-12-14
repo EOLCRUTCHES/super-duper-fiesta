@@ -1,0 +1,24 @@
+
+10 reviews per month
+Month | All exceptions | Oldest first | Model
+    9 |             40 |            3 |     5
+   10 |             38 |            4 |     7
+   11 |             40 |            3 |     5
+   12 |             42 |            2 |     4
+Total |            160 |           12 |    21
+
+25 reviews per month
+Month | All exceptions | Oldest first | Model
+    9 |             40 |            6 |     8
+   10 |             38 |            8 |    10
+   11 |             40 |            4 |     9
+   12 |             42 |            5 |     5
+Total |            160 |           23 |    32
+
+50 reviews per month
+Month | All exceptions | Oldest first | Model
+    9 |             40 |            8 |    14
+   10 |             38 |           13 |    13
+   11 |             40 |            7 |    16
+   12 |             42 |           10 |    12
+Total |            160 |           38 |    55

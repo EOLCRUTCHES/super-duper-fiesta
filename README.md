@@ -1,8 +1,8 @@
 # Which 25 controls should we review?
 
-**Chris Cooper · Applied data science for cybersecurity and audit**
+**Applied data science for cybersecurity and audit**
 
-Thirty years in technology, from Navy electronics to cybersecurity and audit, have shaped the questions I bring to data science. When a team can review only 25 of 500 evidence records each month, how much does the selection method matter?
+Thirty years in technology, from radio electronics to cybersecurity and audit, have shaped the questions I bring to data science. When a team can review only 25 of 500 evidence records each month, how much does the selection method matter?
 
 ## The decision
 
